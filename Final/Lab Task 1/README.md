@@ -4,6 +4,9 @@
 **Assignment:** Final Lab Task 1  
 **Student:** Masudur Rahman  
 **Student ID:** 23-50797-1
+**Course Teacher:** SULTANUL ARIFEEN HAMIM  
+Department of Computer Science  
+American International University-Bangladesh (AIUB)
 
 A four-page course registration system built with Next.js App Router, React, TypeScript, and Tailwind CSS. Students can browse 11 offered courses, check prerequisites, and register for up to 17 credits. Each course has a maximum of 40 seats.
 
@@ -74,4 +77,5 @@ A successful registration displays a green message, adds the course to the regis
 | Drop and register | Dropping PHY 1101 returns its seat to **12/40**. Taking CSC 2107 then brings total credits to **15/17**. |<img width="1905" height="1038" alt="ss11_drop_final" src="https://github.com/user-attachments/assets/6fe9e158-9582-4565-8bce-77e873d33c99" />
 
 | Validation code | The `handleTake` function shows all four checks in the required order. |<img width="1919" height="1079" alt="ss12_code" src="https://github.com/user-attachments/assets/b34286c7-743a-4f66-abf4-beaf2c9fc9f7" />
+
 
