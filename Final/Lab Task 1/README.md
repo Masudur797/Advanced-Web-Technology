@@ -51,7 +51,8 @@ A successful registration displays a green message, adds the course to the regis
 
 | Test | Result | Screenshot |
 | --- | --- | --- |
-| Home page | Displays student information and all four registration rules. | [01 — Home](screenshots/ss01_home.png) |
+| Home page | Displays student information and all four registration rules. |<img width="1917" height="994" alt="ss01_home" src="https://github.com/user-attachments/assets/d5f339f4-f62b-484b-b52a-f8e5426dceb7" />
+
 | Course list | Shows 11 courses. CSC 1205 and CSC 4182 display **FULL**. | [02 — Courses](screenshots/ss02_courses.png) |
 | Course eligibility | Algorithms shows **Not eligible: missing CSC 2106**. | [03 — Course detail](screenshots/ss03_detail.png) |
 | Unknown course | Opening `/registration/courses/XYZ-9999` displays the 404 page. | [04 — Not found](screenshots/ss04_notfound.png) |
